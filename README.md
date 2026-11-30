@@ -9,7 +9,7 @@ A repo of free to use music - drop me a credit if you use it please :-)
   Your browser does not support the audio element.
 </audio>
 
-[Download Bass Move](https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/Bass%20move.m4a)
+[Download Acoustic Smooth](https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/AcousticSmooth.m4a.m4a)
 
 ### Synth Smooth
 <audio controls preload="none">
@@ -17,8 +17,7 @@ A repo of free to use music - drop me a credit if you use it please :-)
   Your browser does not support the audio element.
 </audio>
 
-[Download Bass Move](https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/Bass%20move.m4a)
-
+[Download Synth Smooth](https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/SynthSmooth.m4a)
 
 
 ### Bass Move
