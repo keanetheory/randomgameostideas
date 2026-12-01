@@ -3,6 +3,14 @@ A repo of free to use music - drop me a credit if you use it please :-)
 
 ## Tracks
 
+### Bass move - panny (bass move with pan drum-style soundings)
+<audio controls preload="none">
+  <source src="https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/Bassmove_panny.m4a" type="audio/mp4">
+  Your browser does not support the audio element.
+</audio>
+
+[Download Acoustic Smooth](https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/Bassmove_panny.m4a)
+
 ### Acoustic Smooth
 <audio controls preload="none">
   <source src="https://raw.githubusercontent.com/keanetheory/randomgameostideas/main/AcousticSmooth.m4a" type="audio/mp4">
